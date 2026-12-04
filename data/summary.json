@@ -1,14 +1,14 @@
 {
   "title": "Matrícula 2027",
   "subtitle": "Educación Continua en Estadística",
-  "updated_at": "2026-12-03T09:05-06:00",
-  "incompletas": 6,
+  "updated_at": "2026-12-04T14:53-06:00",
+  "incompletas": 7,
   "courses": [
     {
-      "label": "Programación en R para el análisis de datos",
+      "label": "AO03",
       "value": 12,
       "pct": 100.0,
-      "csv": "data/respuestas-programacion-en-r-para-el-analisis-de-datos.csv",
+      "csv": "data/respuestas-ao03.csv",
       "stats": {
         "total": 12,
         "grado": [

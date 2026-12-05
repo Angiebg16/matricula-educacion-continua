@@ -1,13 +1,13 @@
 {
   "title": "Matrícula 2027",
   "subtitle": "Educación Continua en Estadística",
-  "updated_at": "2026-12-04T14:53-06:00",
+  "updated_at": "2026-12-05T14:33-06:00",
   "incompletas": 7,
   "courses": [
     {
       "label": "AO03",
       "value": 12,
-      "pct": 100.0,
+      "pct": 92.3,
       "csv": "data/respuestas-ao03.csv",
       "stats": {
         "total": 12,
@@ -27,15 +27,11 @@
         ],
         "horario": [
           {
-            "label": "De 5:00 p. m. a 9:00 p. m.",
+            "label": "AO02",
             "value": 6
           },
           {
-            "label": "De 8:00 a. m. a 12:00 m. d. (medio día)",
-            "value": 3
-          },
-          {
-            "label": "Me sirve cualquiera de los dos horarios",
+            "label": "AO03",
             "value": 3
           }
         ],
@@ -116,10 +112,87 @@
           }
         ]
       }
+    },
+    {
+      "label": "Programación en R (inicia 1 de febrero)",
+      "value": 1,
+      "pct": 7.7,
+      "csv": "data/respuestas-programacion-en-r-inicia-1-de-febrero.csv",
+      "stats": {
+        "total": 1,
+        "grado": [
+          {
+            "label": "Bachillerato",
+            "value": 1
+          }
+        ],
+        "horario": [],
+        "provincia": [
+          {
+            "label": "Cartago",
+            "value": 1
+          },
+          {
+            "label": "San José",
+            "value": 0
+          },
+          {
+            "label": "Alajuela",
+            "value": 0
+          },
+          {
+            "label": "Heredia",
+            "value": 0
+          },
+          {
+            "label": "Guanacaste",
+            "value": 0
+          },
+          {
+            "label": "Puntarenas",
+            "value": 0
+          },
+          {
+            "label": "Limón",
+            "value": 0
+          }
+        ],
+        "provincia_sin_dato": 0,
+        "sector": [
+          {
+            "label": "Sector privado",
+            "value": 1
+          },
+          {
+            "label": "Gobierno Central",
+            "value": 0
+          },
+          {
+            "label": "Resto del sector público",
+            "value": 0
+          },
+          {
+            "label": "Organismos internacionales",
+            "value": 0
+          },
+          {
+            "label": "Otro",
+            "value": 0
+          }
+        ],
+        "sector_sin_dato": 0,
+        "daily": [
+          {
+            "date": "2026-12-04",
+            "nuevos": 1,
+            "acumulado": 1
+          }
+        ]
+      }
     }
   ],
   "personal_data_public": false,
-  "total": 12,
+  "total": 13,
   "grado": [
     {
       "label": "Maestría",
@@ -127,7 +200,7 @@
     },
     {
       "label": "Bachillerato",
-      "value": 4
+      "value": 5
     },
     {
       "label": "Licenciatura",
@@ -136,22 +209,18 @@
   ],
   "horario": [
     {
-      "label": "De 5:00 p. m. a 9:00 p. m.",
+      "label": "AO02",
       "value": 6
     },
     {
-      "label": "De 8:00 a. m. a 12:00 m. d. (medio día)",
-      "value": 3
-    },
-    {
-      "label": "Me sirve cualquiera de los dos horarios",
+      "label": "AO03",
       "value": 3
     }
   ],
   "provincia": [
     {
       "label": "Cartago",
-      "value": 1
+      "value": 2
     },
     {
       "label": "San José",
@@ -185,11 +254,11 @@
       "value": 1
     },
     {
-      "label": "Gobierno Central",
-      "value": 0
+      "label": "Sector privado",
+      "value": 1
     },
     {
-      "label": "Sector privado",
+      "label": "Gobierno Central",
       "value": 0
     },
     {
@@ -222,6 +291,11 @@
       "date": "2026-11-11",
       "nuevos": 1,
       "acumulado": 12
+    },
+    {
+      "date": "2026-12-04",
+      "nuevos": 1,
+      "acumulado": 13
     }
   ]
 }

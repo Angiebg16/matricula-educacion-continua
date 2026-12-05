@@ -1,13 +1,14 @@
 ﻿ID;Fecha de envío;Curso;Grado académico;Área de estudio;Horario preferido;Provincia;Cantón;Lugar de trabajo;Sector institucional
-33;2026-10-15 17:02:11;AO03;Maestría;Ingeniería Industrial & Gestión de proyectos;De 8:00 a. m. a 12:00 m. d. (medio día);;Curridabat;Universidad de Costa Rica (Rectoría-Observatorio de Datos Institucionales);
-34;2026-10-15 17:05:03;AO03;Bachillerato;Administración;De 5:00 p. m. a 9:00 p. m.;;Tibas;;
-35;2026-10-15 17:17:55;AO03;Maestría;Ciencias Sociales;De 8:00 a. m. a 12:00 m. d. (medio día);;La Unión;SINAES;
-37;2026-10-15 20:11:24;AO03;Maestría;Salud;De 8:00 a. m. a 12:00 m. d. (medio día);;Desamparados;Universidad de Costa Rica;
-38;2026-10-15 20:46:51;AO03;Bachillerato;Bachillerato en Estadistica;De 5:00 p. m. a 9:00 p. m.;;Goicoechea;.;
-39;2026-10-15 20:53:25;AO03;Licenciatura;Computación;Me sirve cualquiera de los dos horarios;;Vázquez de Coronado;Hogar;
-40;2026-10-16 01:07:15;AO03;Bachillerato;Relaciones Internacionales;De 5:00 p. m. a 9:00 p. m.;;Central;P&G;
-41;2026-10-16 15:08:00;AO03;Maestría;Estadístico;De 5:00 p. m. a 9:00 p. m.;;Montes de Oca;BNCR;
-42;2026-10-16 20:08:29;AO03;Maestría;Estadística;De 5:00 p. m. a 9:00 p. m.;;La Unión;Instituto de Investigaciones Psicológicas;
-43;2026-10-16 21:45:34;AO03;Maestría;Educación;De 5:00 p. m. a 9:00 p. m.;;San Carlos;Tecnológico de Costa Rica, Campus San Carlos;
-44;2026-10-22 16:39:24;AO03;Licenciatura;Datos Geoespaciales;Me sirve cualquiera de los dos horarios;;Montes de Oca;Universidad de Costa Rica;
-47;2026-11-11 00:16:56;AO03;Bachillerato;Estadística;Me sirve cualquiera de los dos horarios;Cartago;San Rafael;;Resto del sector público
+33;2026-10-15 17:02:11;AO03;Maestría;Ingeniería Industrial & Gestión de proyectos;;;Curridabat;Universidad de Costa Rica (Rectoría-Observatorio de Datos Institucionales);
+34;2026-10-15 17:05:03;AO03;Bachillerato;Administración;AO02;;Tibas;;
+35;2026-10-15 17:17:55;AO03;Maestría;Ciencias Sociales;;;La Unión;SINAES;
+37;2026-10-15 20:11:24;AO03;Maestría;Salud;;;Desamparados;Universidad de Costa Rica;
+38;2026-10-15 20:46:51;AO03;Bachillerato;Bachillerato en Estadistica;AO02;;Goicoechea;.;
+39;2026-10-15 20:53:25;AO03;Licenciatura;Computación;AO03;;Vázquez de Coronado;Hogar;
+40;2026-10-16 01:07:15;AO03;Bachillerato;Relaciones Internacionales;AO02;;Central;P&G;
+41;2026-10-16 15:08:00;AO03;Maestría;Estadístico;AO02;;Montes de Oca;BNCR;
+42;2026-10-16 20:08:29;AO03;Maestría;Estadística;AO02;;La Unión;Instituto de Investigaciones Psicológicas;
+43;2026-10-16 21:45:34;AO03;Maestría;Educación;AO02;;San Carlos;Tecnológico de Costa Rica, Campus San Carlos;
+44;2026-10-22 16:39:24;AO03;Licenciatura;Datos Geoespaciales;AO03;;Montes de Oca;Universidad de Costa Rica;
+47;2026-11-11 00:16:56;AO03;Bachillerato;Estadística;AO03;Cartago;San Rafael;;Resto del sector público
+51;2026-12-04 21:09:00;Programación en R (inicia 1 de febrero);Bachillerato;Estadística;;Cartago;Oreamuno;dfdfgd;Sector privado

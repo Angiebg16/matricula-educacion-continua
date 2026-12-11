@@ -1,13 +1,13 @@
 {
   "title": "Matrícula 2027",
   "subtitle": "Educación Continua en Estadística",
-  "updated_at": "2026-12-09T21:09-06:00",
-  "incompletas": 8,
+  "updated_at": "2026-12-10T23:54-06:00",
+  "incompletas": 9,
   "courses": [
     {
       "label": "AO03",
       "value": 12,
-      "pct": 92.3,
+      "pct": 75.0,
       "csv": "data/respuestas-ao03.csv",
       "stats": {
         "total": 12,
@@ -115,14 +115,18 @@
     },
     {
       "label": "Programación en R (inicia 1 de febrero)",
-      "value": 1,
-      "pct": 7.7,
+      "value": 2,
+      "pct": 12.5,
       "csv": "data/respuestas-programacion-en-r-inicia-1-de-febrero.csv",
       "stats": {
-        "total": 1,
+        "total": 2,
         "grado": [
           {
             "label": "Bachillerato",
+            "value": 1
+          },
+          {
+            "label": "Maestría",
             "value": 1
           }
         ],
@@ -134,7 +138,7 @@
           },
           {
             "label": "San José",
-            "value": 0
+            "value": 1
           },
           {
             "label": "Alajuela",
@@ -142,6 +146,165 @@
           },
           {
             "label": "Heredia",
+            "value": 0
+          },
+          {
+            "label": "Guanacaste",
+            "value": 0
+          },
+          {
+            "label": "Puntarenas",
+            "value": 0
+          },
+          {
+            "label": "Limón",
+            "value": 0
+          }
+        ],
+        "provincia_sin_dato": 0,
+        "sector": [
+          {
+            "label": "Sector privado",
+            "value": 1
+          },
+          {
+            "label": "Otro",
+            "value": 1
+          },
+          {
+            "label": "Gobierno Central",
+            "value": 0
+          },
+          {
+            "label": "Resto del sector público",
+            "value": 0
+          },
+          {
+            "label": "Organismos internacionales",
+            "value": 0
+          }
+        ],
+        "sector_sin_dato": 0,
+        "daily": [
+          {
+            "date": "2026-12-04",
+            "nuevos": 1,
+            "acumulado": 1
+          },
+          {
+            "date": "2026-12-10",
+            "nuevos": 1,
+            "acumulado": 2
+          }
+        ]
+      }
+    },
+    {
+      "label": "Descriptiva SPSS – presencial, Lab 014 (inicia 25 de enero)",
+      "value": 1,
+      "pct": 6.2,
+      "csv": "data/respuestas-descriptiva-spss-presencial-lab-014-inicia-25-de-enero.csv",
+      "stats": {
+        "total": 1,
+        "grado": [
+          {
+            "label": "Doctorado",
+            "value": 1
+          }
+        ],
+        "horario": [],
+        "provincia": [
+          {
+            "label": "Heredia",
+            "value": 1
+          },
+          {
+            "label": "San José",
+            "value": 0
+          },
+          {
+            "label": "Alajuela",
+            "value": 0
+          },
+          {
+            "label": "Cartago",
+            "value": 0
+          },
+          {
+            "label": "Guanacaste",
+            "value": 0
+          },
+          {
+            "label": "Puntarenas",
+            "value": 0
+          },
+          {
+            "label": "Limón",
+            "value": 0
+          }
+        ],
+        "provincia_sin_dato": 0,
+        "sector": [
+          {
+            "label": "Resto del sector público",
+            "value": 1
+          },
+          {
+            "label": "Gobierno Central",
+            "value": 0
+          },
+          {
+            "label": "Sector privado",
+            "value": 0
+          },
+          {
+            "label": "Organismos internacionales",
+            "value": 0
+          },
+          {
+            "label": "Otro",
+            "value": 0
+          }
+        ],
+        "sector_sin_dato": 0,
+        "daily": [
+          {
+            "date": "2026-12-10",
+            "nuevos": 1,
+            "acumulado": 1
+          }
+        ]
+      }
+    },
+    {
+      "label": "Regresión – febrero (inicia 15 de febrero)",
+      "value": 1,
+      "pct": 6.2,
+      "csv": "data/respuestas-regresion-febrero-inicia-15-de-febrero.csv",
+      "stats": {
+        "total": 1,
+        "grado": [
+          {
+            "label": "Licenciatura",
+            "value": 1
+          }
+        ],
+        "horario": [],
+        "provincia": [
+          {
+            "label": "Heredia",
+            "value": 1
+          },
+          {
+            "label": "San José",
+            "value": 0
+          },
+          {
+            "label": "Alajuela",
+            "value": 0
+          },
+          {
+            "label": "Cartago",
             "value": 0
           },
           {
@@ -183,7 +346,7 @@
         "sector_sin_dato": 0,
         "daily": [
           {
-            "date": "2026-12-04",
+            "date": "2026-12-10",
             "nuevos": 1,
             "acumulado": 1
           }
@@ -192,11 +355,11 @@
     }
   ],
   "personal_data_public": false,
-  "total": 13,
+  "total": 16,
   "grado": [
     {
       "label": "Maestría",
-      "value": 6
+      "value": 7
     },
     {
       "label": "Bachillerato",
@@ -204,7 +367,11 @@
     },
     {
       "label": "Licenciatura",
-      "value": 2
+      "value": 3
+    },
+    {
+      "label": "Doctorado",
+      "value": 1
     }
   ],
   "horario": [
@@ -223,15 +390,15 @@
       "value": 2
     },
     {
+      "label": "Heredia",
+      "value": 2
+    },
+    {
       "label": "San José",
-      "value": 0
+      "value": 1
     },
     {
       "label": "Alajuela",
-      "value": 0
-    },
-    {
-      "label": "Heredia",
       "value": 0
     },
     {
@@ -251,10 +418,14 @@
   "sector": [
     {
       "label": "Resto del sector público",
-      "value": 1
+      "value": 2
     },
     {
       "label": "Sector privado",
+      "value": 2
+    },
+    {
+      "label": "Otro",
       "value": 1
     },
     {
@@ -263,10 +434,6 @@
     },
     {
       "label": "Organismos internacionales",
-      "value": 0
-    },
-    {
-      "label": "Otro",
       "value": 0
     }
   ],
@@ -296,6 +463,11 @@
       "date": "2026-12-04",
       "nuevos": 1,
       "acumulado": 13
+    },
+    {
+      "date": "2026-12-10",
+      "nuevos": 3,
+      "acumulado": 16
     }
   ]
 }

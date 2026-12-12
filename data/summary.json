@@ -1,13 +1,13 @@
 {
   "title": "Matrícula 2027",
   "subtitle": "Educación Continua en Estadística",
-  "updated_at": "2026-12-10T23:54-06:00",
-  "incompletas": 9,
+  "updated_at": "2026-12-11T23:54-06:00",
+  "incompletas": 13,
   "courses": [
     {
       "label": "AO03",
       "value": 12,
-      "pct": 75.0,
+      "pct": 70.6,
       "csv": "data/respuestas-ao03.csv",
       "stats": {
         "total": 12,
@@ -115,15 +115,15 @@
     },
     {
       "label": "Programación en R (inicia 1 de febrero)",
-      "value": 2,
-      "pct": 12.5,
+      "value": 3,
+      "pct": 17.6,
       "csv": "data/respuestas-programacion-en-r-inicia-1-de-febrero.csv",
       "stats": {
-        "total": 2,
+        "total": 3,
         "grado": [
           {
             "label": "Bachillerato",
-            "value": 1
+            "value": 2
           },
           {
             "label": "Maestría",
@@ -133,11 +133,11 @@
         "horario": [],
         "provincia": [
           {
-            "label": "Cartago",
-            "value": 1
+            "label": "San José",
+            "value": 2
           },
           {
-            "label": "San José",
+            "label": "Cartago",
             "value": 1
           },
           {
@@ -165,7 +165,7 @@
         "sector": [
           {
             "label": "Sector privado",
-            "value": 1
+            "value": 2
           },
           {
             "label": "Otro",
@@ -195,6 +195,11 @@
             "date": "2026-12-10",
             "nuevos": 1,
             "acumulado": 2
+          },
+          {
+            "date": "2026-12-11",
+            "nuevos": 1,
+            "acumulado": 3
           }
         ]
       }
@@ -202,7 +207,7 @@
     {
       "label": "Descriptiva SPSS – presencial, Lab 014 (inicia 25 de enero)",
       "value": 1,
-      "pct": 6.2,
+      "pct": 5.9,
       "csv": "data/respuestas-descriptiva-spss-presencial-lab-014-inicia-25-de-enero.csv",
       "stats": {
         "total": 1,
@@ -279,7 +284,7 @@
     {
       "label": "Regresión – febrero (inicia 15 de febrero)",
       "value": 1,
-      "pct": 6.2,
+      "pct": 5.9,
       "csv": "data/respuestas-regresion-febrero-inicia-15-de-febrero.csv",
       "stats": {
         "total": 1,
@@ -355,7 +360,7 @@
     }
   ],
   "personal_data_public": false,
-  "total": 16,
+  "total": 17,
   "grado": [
     {
       "label": "Maestría",
@@ -363,7 +368,7 @@
     },
     {
       "label": "Bachillerato",
-      "value": 5
+      "value": 6
     },
     {
       "label": "Licenciatura",
@@ -395,7 +400,7 @@
     },
     {
       "label": "San José",
-      "value": 1
+      "value": 2
     },
     {
       "label": "Alajuela",
@@ -417,11 +422,11 @@
   "provincia_sin_dato": 11,
   "sector": [
     {
-      "label": "Resto del sector público",
-      "value": 2
+      "label": "Sector privado",
+      "value": 3
     },
     {
-      "label": "Sector privado",
+      "label": "Resto del sector público",
       "value": 2
     },
     {
@@ -468,6 +473,11 @@
       "date": "2026-12-10",
       "nuevos": 3,
       "acumulado": 16
+    },
+    {
+      "date": "2026-12-11",
+      "nuevos": 1,
+      "acumulado": 17
     }
   ]
 }
